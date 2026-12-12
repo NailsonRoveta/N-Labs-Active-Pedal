@@ -96,6 +96,6 @@ Developed with passion for electronics, technology and sim racing.
 
 ## Mechanical Assembly
 
-![N-Labs Active Pedal](./desenho_técnico.png)
+![N-Labs Active Pedal](./desenho_tecnico.png)
 
 *Illustrative mechanical drawing. Dimensions must be verified before manufacturing.*
