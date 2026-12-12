@@ -1,0 +1,60 @@
+V1.4.24 Multilingual
+Idioma / Language / Idioma: Español, English, Português.
+Seleção imediata, salva no INI. Firmware V7 inalterado.
+Close SimHub and disconnect motor power before compiling or calibrating. Run Compilar.bat as administrator.
+Cierre SimHub y desconecte la alimentación del motor antes de compilar o calibrar. Ejecute Compilar.bat como administrador.
+
+﻿V1.3.9 - experimental
+V1.3.9 - ABS fisico de bancada. Firmware original. Aplicar parametros com motor desligado antes do teste. Botao envia 1/0; firmware atua acima de 1 kgf. Desativacao por perda de telemetria e fechamento e tentativa apenas, sem garantia se USB cair. Use corte fisico independente e reinicie ESP32 se houver falha. Scope sempre mostra a previa dos parametros, mesmo com ABS desligado. Botao ABS sem janela de confirmacao. Scope nao medido. Compilacao Windows pendente.
+
+Monitor ABS: DataCorePlugin.GameData.ABSActive. Contador registra transicoes recebidas; comando enviado nao e confirmacao do ESP32. Modo corrida exige sinal inativo inicial. Simulador tem prioridade. Perda de telemetria tenta enviar 0; desconexao USB impede garantia. Firmware original sem watchdog. Compilacao e teste no SimHub pendentes.
+
+Aviso fixo substitui a janela de configuracao. Confirmacoes de posicionamento para calibracao e tara permanecem. Desligue fisicamente a alimentacao antes de aplicar ou calibrar; o plugin nao verifica a alimentacao.
+
+V1.4.0: selecao de perfil salva automaticamente. Associacao por jogo e carro; selecione o perfil e clique Associar. Troca automatica apenas local, sem envio ao motor. Propriedades CurrentGame, CarModel e CarId precisam ser validadas no SimHub.
+
+V1.4.1: perfil ativo destacado em azul-ciano; botao Tara geral removido. A tara do freio continua ocorrendo na inicializacao do ESP32; ligue com os pedais soltos. Calibracao minimo/maximo dos auxiliares mantida. Firmware inalterado.
+
+V1.4.3: logo original incorporada na DLL, abaixo do angulo do freio, alinhada a esquerda. Extraia todos os arquivos antes de compilar. Firmware inalterado.
+
+V1.4.4: escala de repouso 101-136 graus, offset serial 0-35. Limite de curso preservado; ajuste de curso separado. Aplicar somente com motor desenergizado; teste com corte fisico disponivel. Compilacao Windows pendente.
+
+V1.4.6: curso limitado automaticamente pela posicao de repouso, sem restaurar automaticamente o curso anterior. Ajustes locais; Aplicar freio continua manual, com motor desenergizado. Validacao final preservada. Firmware inalterado. Compilacao Windows pendente.
+
+V1.4.6: cabecalho em duas colunas, perfis e veiculo; status ao lado dos botoes de aplicacao. Sem alteracoes no protocolo ou firmware.
+
+V1.4.7: inversao global conjunta IBT-2 e AS5600, salva no INI. Envio somente em Aplicar freio. Motor desenergizado durante aplicacao; confira sentido e referencias angulares antes de energizar. Firmware inalterado.
+
+V1.4.8: requer firmware v6 incluso. Pacote P com 17 campos: v[13] motor, v[16] AS5600. Pacote antigo de 16 campos conserva inversao conjunta. INI antigo migra inversao conjunta. Nao use plugin novo com firmware antigo: sensor seguira motor. Desenergize fisicamente motor antes de gravar ou aplicar. Confira angulos e sentido de realimentacao antes de energizar. Compilacao e testes fisicos pendentes. Protecoes originais preservadas; sem watchdog.
+
+V1.4.9: simulador por limiar de eixo de freio estimado pela forca serial e pela ultima forca maxima enviada em Aplicar freio (sem ACK). Nao usa percentual de curso. Apos conectar, aplique freio com motor desenergizado para habilitar estimativa. Habilitacao global persistente; limiar por perfil (85% inicial), histerese 2 pontos. ABS real continua em paralelo (OU), com protecoes de sinal anteriores. Firmware V6 inalterado. Sem watchdog: perda de USB pode impedir comando 0. Compilacao Windows e teste fisico pendentes.
+
+V1.4.10: regiao laranja do ABS simulado no grafico de freio, calculada pela curva local e limiar de forca estimado. Previa dos ajustes locais, nao confirmacao de atuacao; aplique freio para sincronizar. Firmware e logica ABS inalterados.
+
+V1.4.11 - Botoes contextuais. Apos conectar, sincronize ambos os auxiliares uma vez (envia os dois do perfil atual). Depois cada botao preserva os ultimos parametros enviados do outro pedal. O firmware nao confirma nem informa os parametros ativos; apos reiniciar o ESP32, reconecte e sincronize novamente. Firmware V6 inalterado.
+
+V1.4.12: icone personalizado no menu SimHub, incorporado na DLL. Firmware V6 inalterado.
+
+V1.4.13: requer firmware V7. AC,curva,dzIni,dzFim e CL,bitePoint,biteWidth,dzIni,dzFim independentes. A antigo permanece aceito. Sem sincronismo; sem ACK. Aplique cada pedal apos conectar/reiniciar conforme necessario. Motor desenergizado durante gravacao e aplicacao. Watchdog pendente. Compilacao e bancada pendentes.
+
+V1.4.14: Aplicar envia e salva somente o pedal selecionado no perfil atual. Ajustes de sliders permanecem locais ate aplicar; simulador habilitado, porta e associacoes continuam globais. Sem confirmacao do ESP32. Firmware V7 inalterado.
+
+V1.4.15: acabamento visual; remove dois textos do cabecalho e alinha botoes Aplicar e status. Firmware V7 inalterado.
+
+V1.4.16: sliders personalizados WPF e layout em duas colunas. Firmware V7 inalterado. Validar compilacao e visual no Windows.
+
+V1.4.17: texto de referencia angular no titulo do slider; remove linha extra para alinhar colunas. Limite dinamico de curso preservado. Firmware V7 inalterado.
+
+V1.4.18: simplifica o titulo do slider de posicao. Firmware V7 inalterado.
+
+V1.4.19: sliders de intensidade e frequencia abaixo do scope ABS; remove nota inferior da interface. ABS fisico atua acima de 1 kgf; scope e previa, nao medicao. Firmware V7 inalterado.
+
+V1.4.20: controles ABS em duas colunas no mesmo grid; linha de diagnostico visual removida. Firmware V7 inalterado.
+
+V1.4.23: altura do Scope ABS reduzida de 210 para 168 (20%). Firmware V7 inalterado.
+
+V1.4.23: logo com fundo transparente e assinatura branca. Firmware V7 inalterado.
+
+V1.4.25: 9 idiomas. Seletor acima da conexao serial. Firmware V7 inalterado.
+
+V1.4.26: revisão ortográfica dos textos em português; protocolo e INI preservados.
