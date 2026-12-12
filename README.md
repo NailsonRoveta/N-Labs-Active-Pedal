@@ -80,7 +80,19 @@ Developed by **Nailson Roveta — Brazil**
 N-Labs Active Pedal Suite is a DIY sim racing pedal system based on the ESP32-S3, featuring an active motor-driven brake pedal and passive accelerator and clutch pedals.
 
 The system integrates with SimHub through a dedicated plugin, providing customizable pedal response, real-time telemetry and ABS feedback.
+## Video Demonstration / Demonstração em Vídeo
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=plloKBoh10g">
+    <img src="https://img.youtube.com/vi/plloKBoh10g/hqdefault.jpg" width="600" alt="N-Labs Active Pedal Demonstration">
+  </a>
+</p>
+
+<p align="center">
+  <b>▶️ Click on the image to watch the video on YouTube</b>
+  <br>
+  Clique na imagem para assistir ao vídeo no YouTube.
+</p>
 ## Main Features
 
 - Active motor-driven brake pedal
