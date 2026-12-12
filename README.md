@@ -93,3 +93,9 @@ Distribution license to be defined before public release.
 N-Labs — Brazil 🇧🇷
 
 Developed with passion for electronics, technology and sim racing.
+
+## Mechanical Assembly
+
+![N-Labs Active Pedal](desenho_t%C3%A9cnico.png)
+
+*Illustrative mechanical drawing. Dimensions must be verified before manufacturing.*
