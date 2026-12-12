@@ -84,11 +84,25 @@ Always physically disconnect motor power before applying settings, calibrating o
 
 Use appropriate electrical protection, mechanical safeguards and an emergency power disconnect.
 
-## License
+## License / Licença
 
-Distribution license to be defined before public release.
+Copyright © 2026 Nailson Roveta — N-Labs, Brazil 🇧🇷
 
----
+This project is licensed under the
+**N-Labs Non-Commercial License V1.0**.
+
+- Free for personal and educational use.
+- Modifications are permitted.
+- Distributed modifications must include the corresponding source code.
+- Commercial use requires prior written authorization.
+- Original authorship and safety warnings must be preserved.
+- N-Labs brand and visual identity are reserved.
+- Provided as is, without warranty.
+
+### Full license / Licença completa
+
+- [English — License](LICENSE)
+- [Português — Licença](LICENSE_PT-BR.md)
 
 ## Author
 
