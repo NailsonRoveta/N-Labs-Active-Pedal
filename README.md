@@ -168,7 +168,35 @@ This project is licensed under the
 N-Labs — Brazil 🇧🇷
 
 Developed with passion for electronics, technology and sim racing.
+## Firmware Dependencies / Dependências do Firmware
 
+The firmware V8.2 was successfully compiled using
+the following development environment:
+
+O firmware V8.2 foi compilado com sucesso utilizando
+o seguinte ambiente de desenvolvimento:
+
+| Component / Componente | Version / Versão |
+|---|---|
+| Arduino IDE | 2.3.11 |
+| ESP32 by Espressif Systems | 3.3.12 |
+| AS5600 Library | 0.6.7 |
+| HX711 Arduino Library | 0.7.5 |
+
+### External Libraries / Bibliotecas Externas
+
+- [AS5600 - Rob Tillaart](https://github.com/RobTillaart/AS5600)
+- [HX711 - bogde](https://github.com/bogde/HX711)
+
+### Board / Placa
+
+ESP32S3 Dev Module
+
+The SPI, Wire, Preferences and USB libraries
+are included in the ESP32 board package.
+
+As bibliotecas SPI, Wire, Preferences e USB
+estão incluídas no pacote de placas ESP32.
 ## Modular Hardware / Hardware Modular
 
 The N-Labs Active Pedal Suite uses commercially available
