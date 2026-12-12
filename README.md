@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./SimHub-Plugin/NLabsLogo.png" width="350">
+</p>
+
 # N-Labs Active Pedal Suite 🇧🇷
 
 **DIY Active Brake Pedal System for Sim Racing**
