@@ -18,6 +18,11 @@ Developed by **Nailson Roveta — Brazil**
 | ESP32-S3 Firmware | V8.2 |
 | SimHub | 9.11.1 |
 
+## Downloads
+
+[⬇️ Download N-Labs Active Pedal Suite](https://github.com/NailsonRoveta/N-Labs-Active-Pedal/releases/latest)
+
+
 ## About the Project
 
 N-Labs Active Pedal Suite is a DIY sim racing pedal system based on the ESP32-S3, featuring an active motor-driven brake pedal and passive accelerator and clutch pedals.
