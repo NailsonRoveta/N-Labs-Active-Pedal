@@ -1,0 +1,75 @@
+N-Labs Non-Commercial License V1.0
+
+Copyright (c) 2026 Nailson Roveta — N-Labs, Brazil.
+
+All rights reserved except as expressly granted by this license.
+
+**1. Permitted Use**
+
+Permission is granted, free of charge, to use, study, reproduce, build, modify and distribute the N-Labs Active Pedal Suite for personal, educational and non-commercial purposes, subject to the conditions of this license.
+
+**2. Commercial Restrictions**
+
+Commercial use, manufacturing for sale, resale, paid distribution, licensing for profit and other commercial exploitation of the project or its derivatives are prohibited without prior written authorization from Nailson Roveta, to the extent such activities require permission under applicable intellectual property law.
+
+**3. Modifications and Source Code**
+
+Private modifications are permitted without an obligation to publish them.
+
+Any distribution of modified software or firmware must include, or provide recipients with free access to, the complete corresponding source code, including the scripts and instructions reasonably necessary to build it.
+
+Distributed modifications must remain subject to this license and clearly identify the changes made.
+
+**4. Attribution**
+
+All distributed copies and derivative works must preserve the original copyright notices, authorship credits and recognition of the project's Brazilian origin.
+
+Original author: Nailson Roveta  
+Project: N-Labs Active Pedal Suite  
+Country of origin: Brazil
+
+No person may falsely claim authorship of the original project.
+
+**5. Brand and Visual Identity**
+
+The N-Labs name, logo and original visual identity are reserved.
+
+This license does not grant permission to use these elements to identify third-party products, imply official endorsement or promote commercial activities.
+
+Their reproduction for accurate attribution and preservation of original project documentation is permitted.
+
+**6. Third-Party Components**
+
+Third-party software, libraries and components remain subject to their respective licenses. Nothing in this license overrides the rights or obligations established by those licenses.
+
+**7. Safety Warning**
+
+This project involves electrical equipment, motorized actuators and mechanical components that may generate significant force and cause injury or property damage.
+
+Always physically disconnect the motor power supply before applying configurations, performing calibration, maintenance or modifying the system.
+
+Appropriate electrical protection, mechanical safety measures and an independent emergency shutdown system must be used.
+
+These safety warnings must be preserved in distributed copies.
+
+**8. Disclaimer of Warranty**
+
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+**9. Limitation of Liability**
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHOR SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGE, INJURY, LOSS OR OTHER LIABILITY ARISING FROM THE USE, CONSTRUCTION, MODIFICATION OR DISTRIBUTION OF THE PROJECT.
+
+Nothing in this license excludes liability that cannot lawfully be excluded.
+
+**10. Termination**
+
+Permissions granted under this license terminate upon violation of its conditions. Any further use requiring permission must cease unless authorization is restored in writing by the copyright holder.
+
+**11. Commercial Authorization**
+
+Requests for commercial authorization must be directed to the original author through the official N-Labs project repository.
+
+Nailson Roveta  
+N-Labs — Brazil  
+2026
