@@ -99,6 +99,41 @@ The system integrates with SimHub through a dedicated plugin, providing customiz
 - Multilingual SimHub interface
 - Native USB HID joystick support
 
+### Arduino IDE Settings / Configurações do Arduino IDE
+
+| Parameter / Parâmetro | Setting / Configuração |
+|---|---|
+| Board | ESP32S3 Dev Module |
+| USB CDC On Boot | Disabled |
+| CPU Frequency | 240MHz (WiFi) |
+| Core Debug Level | None |
+| USB DFU On Boot | Disabled |
+| Erase All Flash Before Sketch Upload | Disabled |
+| Events Run On | Core 1 |
+| Flash Mode | QIO 80MHz |
+| Flash Size | 4MB (32Mb) |
+| JTAG Adapter | Disabled |
+| Arduino Runs On | Core 1 |
+| USB Firmware MSC On Boot | Disabled |
+| Partition Scheme | Default 4MB with spiffs (1.2MB APP/1.5MB SPIFFS) |
+| PSRAM | Disabled |
+| Upload Mode | UART0 / Hardware CDC |
+| Upload Speed | 921600 |
+| USB Mode | USB-OTG (TinyUSB) |
+| Zigbee Mode | Disabled |
+
+> [!IMPORTANT]
+> USB-OTG (TinyUSB) mode is required for native
+> USB HID joystick functionality.
+>
+> O modo USB-OTG (TinyUSB) é necessário para
+> o funcionamento do joystick USB HID nativo.
+>
+> Always physically disconnect motor power
+> before uploading firmware.
+>
+> Sempre desconecte fisicamente a alimentação
+> do motor antes de gravar o firmware.
 ## Hardware
 
 - ESP32-S3 N16R8 with dual USB-C
