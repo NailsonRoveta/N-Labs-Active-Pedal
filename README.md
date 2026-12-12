@@ -103,3 +103,46 @@ Developed with passion for electronics, technology and sim racing.
 ![N-Labs Active Pedal](./desenho_tecnico.png)
 
 *Illustrative mechanical drawing. Dimensions must be verified before manufacturing.*
+---
+
+## SimHub Plugin Interface
+
+N-Labs Active Pedal V1.4.29
+
+### Brake - Force Curve
+
+Customizable brake force curve.
+
+![Brake Curve](Screenshots/Brake_curve.png)
+
+### Brake - Motor Configuration
+
+Active brake motor configuration and adjustments.
+
+![Brake Motor](Screenshots/Brake_motor.png)
+
+### Brake - ABS Feedback
+
+ABS feedback configuration and real-time graph.
+
+![Brake ABS](Screenshots/Brake_ABS.png)
+
+### Throttle
+
+Accelerator pedal configuration and calibration.
+
+![Throttle](Screenshots/Throttle.png)
+
+### Clutch
+
+Clutch pedal configuration and calibration.
+
+![Clutch](Screenshots/Clutch.png)
+
+### Real-Time Telemetry
+
+Real-time monitoring of all three pedals.
+
+![Telemetry](Screenshots/Telemetry.png)
+
+---
