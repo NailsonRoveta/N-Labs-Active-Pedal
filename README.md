@@ -9,7 +9,59 @@
 Developed by **Nailson Roveta — Brazil**
 
 ---
+> [!WARNING]
+> **DIY PROJECT — SAFETY WARNING**
+>
+> The N-Labs Active Pedal Suite is an experimental DIY
+> project intended exclusively for experienced individuals
+> with adequate knowledge of electronics, mechanics,
+> electrical systems and motor control.
+>
+> This project is not a certified commercial product.
+> Incorrect assembly, configuration or operation may
+> cause personal injury or equipment damage.
+>
+> Assembly, modifications and operation are performed
+> entirely at the user's own risk and responsibility.
+>
+> Appropriate electrical protection, mechanical safety
+> devices and a physical emergency stop system are
+> essential.
+>
+> Always physically disconnect motor power before
+> calibration, maintenance or configuration changes.
+>
+> The project is provided AS IS, without warranty,
+> to the extent permitted by applicable law.
 
+> [!WARNING]
+> **PROJETO DIY — AVISO DE SEGURANÇA**
+>
+> O N-Labs Active Pedal Suite é um projeto experimental
+> do tipo faça você mesmo (DIY), destinado exclusivamente
+> a pessoas experientes, com conhecimentos adequados
+> em eletrônica, mecânica, sistemas elétricos e
+> controle de motores.
+>
+> Este projeto não é um produto comercial certificado.
+> A montagem, configuração ou operação incorreta pode
+> causar lesões físicas ou danos aos equipamentos.
+>
+> A montagem, as modificações e a utilização são
+> realizadas inteiramente por conta e risco do usuário,
+> sob sua própria responsabilidade.
+>
+> É indispensável utilizar proteções elétricas adequadas,
+> dispositivos de segurança mecânica e um sistema
+> físico de desligamento de emergência.
+>
+> Desconecte fisicamente a alimentação do motor antes
+> de realizar calibrações, manutenções ou alterações
+> de configuração.
+>
+> O projeto é fornecido no estado em que se encontra,
+> sem garantias, nos limites da legislação aplicável.
+> 
 ## Current Stable Version
 
 | Component | Version |
