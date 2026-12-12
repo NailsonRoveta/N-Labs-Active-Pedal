@@ -1,0 +1,95 @@
+# N-Labs Active Pedal Suite 🇧🇷
+
+**DIY Active Brake Pedal System for Sim Racing**
+
+Developed by **Nailson Roveta — Brazil**
+
+---
+
+## Current Stable Version
+
+| Component | Version |
+|---|---|
+| N-Labs SimHub Plugin | V1.4.29 |
+| ESP32-S3 Firmware | V8.2 |
+| SimHub | 9.11.1 |
+
+## About the Project
+
+N-Labs Active Pedal Suite is a DIY sim racing pedal system based on the ESP32-S3, featuring an active motor-driven brake pedal and passive accelerator and clutch pedals.
+
+The system integrates with SimHub through a dedicated plugin, providing customizable pedal response, real-time telemetry and ABS feedback.
+
+## Main Features
+
+- Active motor-driven brake pedal
+- Customizable brake force curve
+- Adjustable pedal position and travel
+- Adjustable preload, damping and friction
+- Motor PWM and proportional gain adjustment
+- ABS feedback and standalone ABS simulator
+- Accelerator response curve
+- Adjustable clutch bite point
+- Pedal calibration and dead zones
+- Real-time telemetry for all three pedals
+- Four driving profiles
+- Automatic vehicle profile association
+- Persistent configuration storage on ESP32-S3
+- Multilingual SimHub interface
+- Native USB HID joystick support
+
+## Hardware
+
+- ESP32-S3 N16R8 with dual USB-C
+- IBT-2 BTS7960 motor driver
+- ADS1220 24-bit ADC
+- AS5600 magnetic position sensor
+- 2 x HX711 load cell amplifiers
+- Brake, accelerator and clutch load cells
+- DC motor and compatible power supply
+
+## Driving Profiles
+
+- Formula 1
+- GT3 / Prototypes
+- Rally / Drift
+- Road Car
+
+## Documentation
+
+- Portuguese User Manual
+- English User Manual
+- Installation and configuration guide
+- Electrical wiring diagrams
+
+Documentation and release files are being prepared for publication.
+
+## Project Status
+
+- Firmware: Functional
+- SimHub Plugin: Functional
+- Active Brake Pedal: Prototype tested
+- Accelerator and Clutch: Functional
+- Custom PCB: Under development
+
+## Safety Warning
+
+This project involves a powered mechanical actuator.
+
+Always physically disconnect motor power before applying settings, calibrating or modifying the system.
+
+Use appropriate electrical protection, mechanical safeguards and an emergency power disconnect.
+
+## License
+
+Distribution license to be defined before public release.
+
+---
+
+## Author
+
+**Nailson Roveta**
+
+N-Labs — Brazil 🇧🇷
+
+Developed with passion for electronics, technology and sim racing.
