@@ -112,6 +112,31 @@ N-Labs — Brazil 🇧🇷
 
 Developed with passion for electronics, technology and sim racing.
 
+## Modular Hardware / Hardware Modular
+
+The N-Labs Active Pedal Suite uses commercially available
+electronic modules and does not require a dedicated PCB.
+
+Users are free to develop their own electronic assembly,
+PCB layout and enclosure, provided that the electrical
+connections and safety requirements are respected.
+
+A dedicated N-Labs PCB may be developed and released
+in the future as an optional accessory.
+
+---
+
+O N-Labs Active Pedal Suite utiliza módulos eletrônicos
+disponíveis comercialmente e não necessita de uma
+placa de circuito impresso (PCB) dedicada.
+
+Os usuários têm liberdade para desenvolver sua própria
+montagem eletrônica, placa de circuito impresso e caixa,
+desde que sejam respeitadas as conexões elétricas e
+os requisitos de segurança do projeto.
+
+Uma PCB dedicada N-Labs poderá ser desenvolvida e
+disponibilizada futuramente como um acessório opcional.
 ## Mechanical Assembly
 
 ![N-Labs Active Pedal](./desenho_tecnico.png)
